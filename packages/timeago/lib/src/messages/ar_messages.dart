@@ -59,7 +59,7 @@ class ArMessages implements LookupMessages {
     if (days == 2) {
       return 'يومين';
     } else if (days > 2 && days < 11) {
-      return '$days ايام';
+      return '$days أيام';
     } else {
       return '$days يوم';
     }
@@ -72,7 +72,7 @@ class ArMessages implements LookupMessages {
     if (months == 2) {
       return 'شهرين';
     } else if (months > 2 && months < 11) {
-      return '$months اشهر';
+      return '$months أشهر';
     } else if (months > 10) {
       return '$months شهر';
     }
