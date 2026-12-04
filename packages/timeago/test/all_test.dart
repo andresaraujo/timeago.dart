@@ -75,6 +75,28 @@ void main() {
           timeago.format(now.add(Duration(seconds: 1700)), allowFromNow: true);
       expect(result, equals('28 minutes from now'));
     });
+
+    test('should format hu messages', () async {
+      timeago.setLocaleMessages('hu', timeago.HuMessages());
+      timeago.setLocaleMessages('hu_short', timeago.HuShortMessages());
+
+      var clock = now.add(Duration(days: 1));
+      var result = timeago.format(now, locale: 'hu', clock: clock);
+      expect(result, equals('egy nappal ezelőtt'));
+
+      clock = now.add(Duration(days: 5));
+      result = timeago.format(now, locale: 'hu', clock: clock);
+      expect(result, equals('5 nappal ezelőtt'));
+
+      clock = now.subtract(Duration(minutes: 5));
+      result =
+          timeago.format(now, locale: 'hu', clock: clock, allowFromNow: true);
+      expect(result, equals('5 perccel később'));
+
+      clock = now.add(Duration(days: 100));
+      result = timeago.format(now, locale: 'hu_short', clock: clock);
+      expect(result, equals('3 hónap'));
+    });
   });
 
   /*group('Ago', () {
