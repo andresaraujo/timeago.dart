@@ -3,35 +3,35 @@ import 'package:timeago/src/messages/lookupmessages.dart';
 /// Hungarian Messages
 class HuMessages implements LookupMessages {
   @override
-  String prefixAgo() => 'ezelőtt';
+  String prefixAgo() => '';
   @override
-  String prefixFromNow() => 'mostantól';
+  String prefixFromNow() => '';
   @override
-  String suffixAgo() => 'e';
+  String suffixAgo() => 'ezelőtt';
   @override
-  String suffixFromNow() => 'mostantól';
+  String suffixFromNow() => 'később';
   @override
-  String lessThanOneMinute(int seconds) => 'kevesebb mint egy perc';
+  String lessThanOneMinute(int seconds) => 'kevesebb mint egy perccel';
   @override
-  String aboutAMinute(int minutes) => 'kb. egy perc';
+  String aboutAMinute(int minutes) => 'kb. egy perccel';
   @override
-  String minutes(int minutes) => '$minutes perc';
+  String minutes(int minutes) => '$minutes perccel';
   @override
-  String aboutAnHour(int minutes) => 'kb. 1 óra';
+  String aboutAnHour(int minutes) => 'kb. 1 órával';
   @override
-  String hours(int hours) => '$hours óra';
+  String hours(int hours) => '$hours órával';
   @override
-  String aDay(int hours) => 'egy nap';
+  String aDay(int hours) => 'egy nappal';
   @override
-  String days(int days) => '$days napok';
+  String days(int days) => '$days nappal';
   @override
-  String aboutAMonth(int days) => 'kb. egy hónap';
+  String aboutAMonth(int days) => 'kb. egy hónappal';
   @override
-  String months(int months) => '$months hónap';
+  String months(int months) => '$months hónappal';
   @override
-  String aboutAYear(int year) => 'kb. egy év';
+  String aboutAYear(int year) => 'kb. egy évvel';
   @override
-  String years(int years) => '$years évek';
+  String years(int years) => '$years évvel';
   @override
   String wordSeparator() => ' ';
 }
@@ -39,13 +39,13 @@ class HuMessages implements LookupMessages {
 /// Hungarian  short Messages
 class HuShortMessages implements LookupMessages {
   @override
-  String prefixAgo() => 'ezelőtt';
+  String prefixAgo() => '';
   @override
-  String prefixFromNow() => 'mostantól';
+  String prefixFromNow() => '';
   @override
-  String suffixAgo() => 'e';
+  String suffixAgo() => '';
   @override
-  String suffixFromNow() => 'mostantól';
+  String suffixFromNow() => '';
   @override
   String lessThanOneMinute(int seconds) => 'kevesebb mint egy perc';
   @override
@@ -63,7 +63,7 @@ class HuShortMessages implements LookupMessages {
   @override
   String aboutAMonth(int days) => 'kb. 1 hónap';
   @override
-  String months(int months) => '$months honap';
+  String months(int months) => '$months hónap';
   @override
   String aboutAYear(int year) => 'kb. 1 év';
   @override
