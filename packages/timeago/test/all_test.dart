@@ -77,6 +77,46 @@ void main() {
     });
   });
 
+  group('Croatian (hr) pluralization', () {
+    final hr = timeago.HrMessages();
+
+    test('minutes use the correct plural form', () {
+      // "one" form: numbers ending in 1 (except 11)
+      expect(hr.minutes(1), equals('1 minutu'));
+      expect(hr.minutes(21), equals('21 minutu'));
+      // "few" form: numbers ending in 2, 3, 4 (except 12, 13, 14)
+      expect(hr.minutes(2), equals('2 minute'));
+      expect(hr.minutes(3), equals('3 minute'));
+      expect(hr.minutes(4), equals('4 minute'));
+      expect(hr.minutes(24), equals('24 minute'));
+      expect(hr.minutes(34), equals('34 minute'));
+      // "other" form: everything else
+      expect(hr.minutes(5), equals('5 minuta'));
+      expect(hr.minutes(8), equals('8 minuta'));
+      expect(hr.minutes(11), equals('11 minuta'));
+      expect(hr.minutes(12), equals('12 minuta'));
+      expect(hr.minutes(20), equals('20 minuta'));
+    });
+
+    test('hours use the correct plural form', () {
+      expect(hr.hours(1), equals('1 sat'));
+      expect(hr.hours(4), equals('4 sata'));
+      expect(hr.hours(8), equals('8 sati'));
+      expect(hr.hours(12), equals('12 sati'));
+      expect(hr.hours(20), equals('20 sati'));
+    });
+
+    test('months use the correct plural form', () {
+      expect(hr.months(4), equals('4 mjeseca'));
+      expect(hr.months(8), equals('8 mjeseci'));
+    });
+
+    test('years use the correct plural form', () {
+      expect(hr.years(4), equals('4 godine'));
+      expect(hr.years(8), equals('8 godina'));
+    });
+  });
+
   /*group('Ago', () {
     test('less than a minute ago', () {
       var result = fuzzy.format(now.subtract(new Duration(seconds: 1)));
